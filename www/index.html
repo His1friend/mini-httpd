@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>mini-httpd — 高并发 HTTP 服务器</title>
+    <style>
+        body { font-family: sans-serif; max-width: 800px; margin: 50px auto; padding: 0 20px; }
+        h1 { color: #333; border-bottom: 2px solid #4CAF50; padding-bottom: 10px; }
+        .status { background: #e8f5e9; padding: 15px; border-radius: 5px; border-left: 4px solid #4CAF50; }
+        code { background: #f4f4f4; padding: 2px 6px; border-radius: 3px; }
+    </style>
+</head>
+<body>
+    <h1>mini-httpd 运行成功!</h1>
+    <div class="status">
+        <p>这是一个由 epoll + 线程池驱动的高性能 C++ HTTP 服务器。</p>
+        <p>测试命令:</p>
+        <ul>
+            <li><code>curl http://localhost:8080/</code></li>
+            <li><code>ab -n 10000 -c 100 http://localhost:8080/</code> (压力测试)</li>
+            <li><code>wrk -t4 -c100 -d10s http://localhost:8080/</code> (性能测试)</li>
+        </ul>
+    </div>
+</body>
+</html>
